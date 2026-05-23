@@ -26,4 +26,4 @@ and wants to bridge the gap between technology and business.
 | [RFID Inventory](https://github.com/aryanandha07/RFID_Inventory_system) | Smart manufacturing inventory tracker | HTML, RFID |
 
 ## 📫 Let's connect
-[![LinkedIn](https://www.linkedin.com/in/aryanandha-v/)
+[LinkedIn]https://www.linkedin.com/in/aryanandha-v/
